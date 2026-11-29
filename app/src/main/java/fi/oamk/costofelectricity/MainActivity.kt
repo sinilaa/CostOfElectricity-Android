@@ -191,7 +191,7 @@ class MainActivity : ComponentActivity() {
                         )
                     }
 
-                    // Surface displays the final electricity cost in a colored box
+                    // Surface displays the final electricity cost rounded to nearest int in a colored box
                     Surface(
                         modifier = Modifier
                             .align(Alignment.CenterHorizontally)
@@ -200,7 +200,7 @@ class MainActivity : ComponentActivity() {
                         color = bluePurple
                     ) {
                         Text(
-                            text = "${totalCost.toInt()} €",
+                            text = "${totalCost.roundToInt()} €",
                             modifier = Modifier.padding(16.dp),
                             fontSize = 20.sp,
                             color = Color.White,
