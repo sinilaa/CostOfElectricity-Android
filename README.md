@@ -1,4 +1,4 @@
-**# Cost of Electricity Calculator
+# Cost of Electricity Calculator
 
 ## Description
 
