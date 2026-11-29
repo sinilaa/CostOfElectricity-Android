@@ -38,4 +38,4 @@ If the consumption input is empty or contains a non-numeric value, the applicati
 2. Open the project in Android Studio.
 3. Wait for Gradle to sync the project.
 4. Connect an Android phone with USB debugging enabled, or start an Android emulator.
-5. Click the Run button in Android Studio to launch the application.**
+5. Click the Run button in Android Studio to launch the application.
